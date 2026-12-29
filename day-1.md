@@ -2,6 +2,8 @@
 
 ## Morning Planning
 
+<img alt="Cloudy morning" src="https://github.com" width="100" align="right">
+
 - [ ] Check out the [GitHub blog](https://github.blog) for topic ideas.
 - [ ] Learn about [GitHub Pages](https://github.com).
 - [ ] Convert my first blog post into an actual webpage.
